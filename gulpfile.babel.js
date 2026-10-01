@@ -14,6 +14,11 @@ import webpack2      from 'webpack';
 import named         from 'vinyl-named';
 import uncss         from 'uncss';
 import autoprefixer  from 'autoprefixer';
+import dartSass      from 'sass';
+import gulpSass      from 'gulp-sass';
+
+// gulp-sass 5+ requires an explicit Sass compiler (Dart Sass)
+const sassCompiler = gulpSass(dartSass);
 
 // Load all Gulp plugins into one variable
 const $ = plugins();
@@ -89,10 +94,11 @@ function sass() {
 
   return gulp.src('src/assets/scss/app.scss')
     .pipe($.sourcemaps.init())
-    .pipe($.sass({
-      includePaths: PATHS.sass
+    .pipe(sassCompiler({
+      loadPaths: PATHS.sass,
+      quietDeps: true
     })
-      .on('error', $.sass.logError))
+      .on('error', sassCompiler.logError))
     .pipe($.postcss(postCssPlugins))
     .pipe($.if(PRODUCTION, $.cleanCss({ compatibility: 'ie9' })))
     .pipe($.if(!PRODUCTION, $.sourcemaps.write()))
@@ -102,6 +108,9 @@ function sass() {
 
 let webpackConfig = {
   mode: (PRODUCTION ? 'production' : 'development'),
+  // Minification is handled by gulp-uglify below
+  optimization: { minimize: false },
+  performance: { hints: false },
   module: {
     rules: [
       {

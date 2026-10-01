@@ -1,3 +1,4 @@
+@use "sass:map";
 
 
 // Image Background classes
@@ -35,7 +36,7 @@ $bg-styles:(
 );
 @each $scope, $values in $bg-styles {
     @each $bp,$vals in $values {
-        @media (min-width: map-get($breakpoints,$bp)){
+        @media (min-width: map.get($breakpoints,$bp)){
             .bg-style-#{$scope} {
                 @each $param,$val in $vals {
                     #{$param}: #{$val};
@@ -65,7 +66,7 @@ $img-styles:(
 );
 @each $scope, $values in $img-styles {
     @each $bp,$vals in $values {
-        @media (min-width: map-get($breakpoints,$bp)){
+        @media (min-width: map.get($breakpoints,$bp)){
             .img-style-#{$scope} {
                 @each $param,$val in $vals {
                     #{$param}: #{$val};
@@ -220,7 +221,7 @@ $font-styles: (
 @each $scope,$bps in $font-styles {
     .font-style-#{$scope} {
         @each $bp,$attrs in $bps {
-            @media (min-width: map-get($breakpoints,$bp)) {
+            @media (min-width: map.get($breakpoints,$bp)) {
                 @each $attr,$val in $attrs {
                     #{$attr}: $val;
                 }

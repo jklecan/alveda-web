@@ -1,5 +1,7 @@
-// expandables
+@use "sass:map";
+@use "sass:math";
 
+// expandables
 
 .expandable-trigger {
     cursor:pointer;
@@ -10,7 +12,7 @@
         background-position:center center;
         $heights: (
             // small:50px,
-            mobile: percentage(1/2),
+            mobile: math.percentage(0.5),
         );
         @include expand-into-property($heights,height,1);
     }
@@ -23,7 +25,7 @@
         background-position:center center;
         $heights: (
             // small:50px,
-            mobile: percentage(1/3),
+            mobile: math.percentage(math.div(1, 3)),
         );
         @include expand-into-property($heights,height,1);
     }
@@ -74,7 +76,7 @@ $expandables: (
 
                 > * {
                     width:100%;
-                    transition: map-get($values,dir) $speed ease-in-out;
+                    transition: map.get($values,dir) $speed ease-in-out;
                 }
                 .inactive-content {
                     position:relative;
@@ -82,7 +84,7 @@ $expandables: (
                     top:0;
                     left:0;//-100%;
                     height: 100%;
-                    transition: all $speed/2 ease-in-out;
+                    transition: all $speed*0.5 ease-in-out;
                     img.project-img{
                         width:100%; height: 100%; object-fit: cover; display: inline-block;
                     }
@@ -94,7 +96,7 @@ $expandables: (
                         bottom: 20px;
                         //height: 0px;
                         height:55px;
-                        transition: right $speed/2 ease-in-out;
+                        transition: right $speed*0.5 ease-in-out;
                     }
                     &:hover {
 
@@ -108,7 +110,7 @@ $expandables: (
                 }
                 .active-content {
                     top: 0;
-                    left:map-get($values,percentage);
+                    left:map.get($values,percentage);
 
                     position:absolute;
                     height:100%;
@@ -117,10 +119,10 @@ $expandables: (
 
                 &:hover {
                     .inactive-content {
-                        left:map-get($values,hoverOp);
+                        left:map.get($values,hoverOp);
                     }
                     .active-content {
-                        left: calc( #{map-get($values,percentage)} + #{map-get($values,hoverOp)} );
+                        left: calc( #{map.get($values,percentage)} + #{map.get($values,hoverOp)} );
 
                     }
                 }
@@ -138,7 +140,7 @@ $expandables: (
                         overflow:none !important;
 
                         .inactive-content {
-                            left:map-get($values,percentageOp);
+                            left:map.get($values,percentageOp);
                             // transform: translateX( map-get($values,percentageOp) );
                         }
                         .active-content {
@@ -170,11 +172,11 @@ $expandables: (
                     }
                     .active-content {
                         position:absolute;
-                        left:map-get($values,percentage);
+                        left:map.get($values,percentage);
                         //transform: translateX( map-get($values,percentage) );
                         top:0;
                         height:100%;
-                        transition: map-get($values,dir) $speed ease-in-out;
+                        transition: map.get($values,dir) $speed ease-in-out;
                         // transition: transform $speed ease-in-out;
                     }
                 }
@@ -191,7 +193,7 @@ $expandables: (
                             @media (max-width:$expandable-extend) {
                                 width:200%;
                                 @if $direction == rtl {
-                                    left:map-get($values,percentageOp) !important;
+                                    left:map.get($values,percentageOp) !important;
                                     // transform:translateX( map-get($values,percentageOp) ) !important;
                                 }  
                             }

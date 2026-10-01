@@ -1,3 +1,4 @@
+@use "sass:map";
 // barevnost
 
 $custom-palette: (
@@ -109,7 +110,7 @@ $gutters: (
 $sides: (top, right, bottom, left);
 @each $scope, $vals in $gutters {
     @each $bp,$val in $vals {
-        @media (min-width: map-get($breakpoints,$bp)) {
+        @media (min-width: map.get($breakpoints,$bp)) {
             .padding-#{$scope} {
                 padding: $val;
             }
@@ -193,8 +194,8 @@ $bgpos: (
     horizontal: (left, right, center),
     vertical: (top, bottom, center ),
 );
-@each $hor in map-get($bgpos,horizontal) {
-    @each $ver in map-get($bgpos,vertical) {
+@each $hor in map.get($bgpos,horizontal) {
+    @each $ver in map.get($bgpos,vertical) {
         .bgpos-#{$ver}-#{$hor} {
             background-position: $ver $hor !important;
         }
@@ -227,7 +228,7 @@ $bgsizes:(cover, contain);
 // Alignement utilities
 // 
 .center-content-vertically-using-flex {
-    @media ( min-width:map-get($breakpoints,medium) ) {
+    @media ( min-width:map.get($breakpoints,medium) ) {
         display:flex;
         align-items:center;
         height:100%;
@@ -241,7 +242,7 @@ $bgsizes:(cover, contain);
 }
 
 .nullator {
-    @media (max-width:map-get($breakpoints,intermedium)) {
+    @media (max-width:map.get($breakpoints,intermedium)) {
         padding-bottom:0 !important;
     }
 }

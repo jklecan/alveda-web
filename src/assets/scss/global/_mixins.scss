@@ -1,7 +1,8 @@
+@use "sass:map";
 // mixin expanding a responsive list
 @mixin expand-list($list){
     @each $breakpoint, $props in $list {
-        $scope: map-get($breakpoints,$breakpoint);
+        $scope: map.get($breakpoints,$breakpoint);
         @media (min-width:$scope) {
             @each $prop, $value in $props {
                 #{$prop}:#{$value};
@@ -13,8 +14,8 @@
 // mixin expanding a particulat nested list
 @mixin expand-list-choice($list,$option) {
     @each $breakpoint,$choices in $list {
-        @media (min-width:map-get($breakpoints,$breakpoint)) {
-            $props: map-get($choices,$option);
+        @media (min-width:map.get($breakpoints,$breakpoint)) {
+            $props: map.get($choices,$option);
             @each $prop,$value in $props {
                 #{$prop}: rem-calc($value);
             }
@@ -25,7 +26,7 @@
 // expand a list into a specified value 
 @mixin expand-into-property($list,$property,$aspect:1) {
     @each $breakpoint,$value in $list {
-        @media (min-width:map-get($breakpoints,$breakpoint)) {
+        @media (min-width:map.get($breakpoints,$breakpoint)) {
             #{$property}:$value * $aspect;
         }
     }
@@ -34,7 +35,7 @@
 // expand a list into a specified value without aspect
 @mixin expand-into-property-direct($list,$property) {
     @each $breakpoint,$value in $list {
-        @media (min-width:map-get($breakpoints,$breakpoint)) {
+        @media (min-width:map.get($breakpoints,$breakpoint)) {
             #{$property}:$value;
         }
     }
@@ -43,7 +44,7 @@
 // mixin outputting a responsive grrid cell
 @mixin custom_cell($list) {
     @each $size,$column in $list {
-        @media (min-width:map-get($breakpoints,$size)) {
+        @media (min-width:map.get($breakpoints,$size)) {
             @include xy-cell($column, true, $grid-margin-gutters, margin, (left,right), $size, false);
         }
     }

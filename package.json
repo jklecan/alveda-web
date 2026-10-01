@@ -4,8 +4,8 @@
   "description": "Official ZURB Template for Foundation for Sites.",
   "main": "gulpfile.babel.js",
   "scripts": {
-    "start": "cross-env NODE_OPTIONS=--openssl-legacy-provider gulp",
-    "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider gulp build --production"
+    "start": "gulp",
+    "build": "gulp build --production"
   },
   "author": "ZURB <foundation@zurb.com>",
   "license": "MIT",
@@ -38,17 +38,19 @@
     "gulp-imagemin": "^4.1.0",
     "gulp-load-plugins": "^1.6.0",
     "gulp-postcss": "^8.0.0",
-    "gulp-sass": "^4.1.0",
+    "gulp-sass": "^6.0.1",
     "gulp-sourcemaps": "^2.6.4",
     "gulp-uglify": "^3.0.2",
+    "imagemin-jpegtran": "^7.0.0",
     "js-yaml": "^3.14.1",
     "panini": "^1.7.1",
     "rimraf": "^2.7.1",
+    "sass": "^1.77.8",
     "style-sherpa": "^1.0.0",
     "uncss": "^0.16.2",
     "vinyl-named": "^1.1.0",
-    "webpack": "^4.44.2",
-    "webpack-stream": "^5.1.1",
+    "webpack": "^5.95.0",
+    "webpack-stream": "^7.0.0",
     "yargs": "^12.0.2"
   },
   "repository": {
@@ -64,5 +66,8 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "uglify-js": "^3.19.3"
+  }
 }

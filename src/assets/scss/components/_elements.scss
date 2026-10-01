@@ -1,3 +1,4 @@
+@use "sass:map";
 // General Overrides
 
 blockquote {
@@ -206,7 +207,7 @@ ul {
 }
 
 .strange-background {
-    @media (min-width:map-get($breakpoints,overmedium)) {
+    @media (min-width:map.get($breakpoints,overmedium)) {
         background-image: url(../img/misc/strange-background.svg);
         background-repeat: no-repeat;
         background-size: contain;
@@ -261,10 +262,10 @@ a.readmore-toggle {
     position:absolute;
     bottom: 0;
     right: 47%;
-    @media (max-width:map-get($breakpoints,submedium)) {
+    @media (max-width:map.get($breakpoints,submedium)) {
         right: 37%;
     }
-    @media (max-width:map-get($breakpoints,intermedium)) {
+    @media (max-width:map.get($breakpoints,intermedium)) {
         right: 25%;
         display:none;
     }
