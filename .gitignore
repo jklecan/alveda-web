@@ -1,4 +1,8 @@
 .DS_Store
 node_modules
 npm-debug.log
-css
+bower_components
+*.swp
+.cache
+.idea
+etc/

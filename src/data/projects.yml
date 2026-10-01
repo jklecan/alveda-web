@@ -1,0 +1,80 @@
+- id: smr
+  index: 1
+  name: "MALÉ A MODULÁRNÍ REAKTORY | SMR"
+  logo: smr.svg
+  html-cover: <div class="text-center"><div class="color-darkest-gray project-header-standard">MALÉ A MODULÁRNÍ</div><div class="color-white project-header-standard">REAKTORY</div></div>
+  bg: smr
+  color: black
+  image-inactive: alveda_PRmarketing.jpg
+  li:
+    - Mezinárodní konference, která přináší informace z reálných projektů výstavby jaderných reaktorů menšího výkonu a jak se z nich můžeme poučit při rozvíjení jaderných technologií.
+    - Je určena odborníkům, technické veřejnosti, studentům, municipalitám a zájemcům o jadernou energetiku.
+  border: light-gray
+  url: https://www.konferencesmr.cz/
+- id: mec
+  index: 2
+  name: "MEMBRANE Energy Cup"
+  logo: mec.svg
+  html-cover: <div class="text-center"><div class="color-dark-gray project-header-standard">MEMBRANE</div><div class="color-white project-header-standard">ENERGY CUP</div></div>
+  bg: mec
+  color: white
+  image-inactive: alveda_membrane.jpg
+  subtitle: "Sportovně-společenské tenisové setkání"
+  li:
+    - zaměřeno na společnosti působící v oblasti energetiky, plynárenství, chemického průmyslu, investorů a municipalit z jednotlivých regionů.
+    - Jeho posláním je jako u mnoha dalších projektů PROPOJOVAT.
+  border: light-gray
+- id: ne
+  index: 3
+  name: "NUCLEAR ENCOUNTER"
+  logo: ne.svg
+  html-cover: <div class="project-header-smaller font-weight-bold color-darkest-gray">JADERNÉ SETKÁNÍ&nbsp;/<br>JADROVÉ STRETNUTIE&nbsp;/</div><div class="project-header-standard">NUCLEAR<br>ENCOUNTER</div>
+  bg: ne
+  color: black
+  image-inactive: alveda_nuclear.jpg
+  li:
+    - Setkání jaderníků, které si klade za cíl obnovit tradici pravidelných setkávání odborníků z českých a slovenských jaderných elektráren.
+    - Odborná konference určená pro top management jaderných provozů a jejich servisních a dodavatelských organizací.
+  url: https://www.alvedanuclear.cz/
+  border: dark-gray
+- id: mak
+  index: 4
+  name: Marketing a komunikace
+  logo: mak.svg
+  html-cover: <div class="text-center"><div class="color-darkest-gray project-header-standard">MARKETING</div><div class="color-white project-header-standard">a&nbsp;KOMUNIKACE</div></div>
+  bg: mak
+  color: black
+  image-inactive: alveda_PRmarketing.jpg
+  subtitle: "Podpora v oblasti PR, interní i externí firemní komunikace"
+  li:
+    - Zrealizujeme vstupní průzkum zadaného tématu, zpracujeme a zanalyzujeme data a společně navrhneme účinné nástroje a postupy.
+    - Podporu poskytneme v dlouhodobém rozvoji, nápomocni budeme v zajištění potřebných komunikačních platforem – strategicky i prakticky.
+  border: light-gray
+- id: begt
+  index: 5
+  name: "Business Energy Golf Tour"
+  logo: begt-01.svg
+  html-cover: <div class="project-header-standard">BUSINESS ENERGY</div><div class="color-white project-header-standard">GOLF TOUR</div>
+  bg: begt
+  color: black
+  image-inactive: alveda_golf.jpg
+  subtitle: Nadnárodní golfová túra s více než dvacetiletou tradicí
+  li:
+    - Je zaměřena na top management a majitele společností působících v energetice, teplárenství, strojírenství, stavebnictví a dopravě.
+    - Její přidaná hodnota spočívá především v propojování a ve vytváření rodinné atmosféry.
+    - Ve spolupráci s Nadačním fondem Mathilda podporuje nevidomé.
+
+  border: light-gray
+- id: infra
+  index: 6
+  name: "INFRASTRUKTURA MĚST A OBCÍ"
+  logo: infra.svg
+  html-cover: <div class="text-center"><div class="color-dark-gray project-header-standard">INFRASTRUKTURA</div><div class="color-white project-header-standard"> MĚST A OBCÍ</div></div>
+  bg: infra
+  color: white
+  image-inactive: alveda_doprava_new.jpg
+  subtitle: Konference s cílem představit koncepční přístup pro vytváření svazků
+  li:
+    - Propojit slovenská a česká města a obce s odborníky z oblasti tepláren, spaloven, svozových společností, materiálového využití, dodavateli paliv, technologií, akademické sféry a státních institucí.
+  border: light-gray
+  url: http://www.konferenceinfrastruktura.cz/

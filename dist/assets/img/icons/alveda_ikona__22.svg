@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd" [
+	<!ENTITY st0 "fill:none;stroke:#E6007E;stroke-width:4.9167;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st1 "fill:none;stroke:#B2B2B2;stroke-width:4.5992;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st2 "fill:none;stroke:#E6007E;stroke-width:3.8857;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st3 "display:inline;fill:none;stroke:#878787;stroke-width:3.2851;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st4 "fill:none;stroke:#B2B2B2;stroke-width:3.596;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st5 "fill:none;stroke:#B2B2B2;stroke-width:4.5769;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st6 "fill:none;stroke:#C6C6C6;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st7 "fill:none;stroke:#E6007E;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st8 "fill:none;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;">
+	<!ENTITY st9 "fill:none;stroke:#E6007E;stroke-width:4.5992;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st10 "fill:none;stroke:#878787;stroke-width:5.0901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st11 "fill:#0B727F;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st12 "fill:none;stroke:#B2B2B2;stroke-width:3.5003;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st13 "fill:none;stroke:#B2B2B2;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st14 "fill:none;stroke:#B2B2B2;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st15 "fill:#FFFFFF;stroke:#B2B2B2;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st16 "fill:none;stroke:#B2B2B2;stroke-width:4.3152;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st17 "fill:none;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st18 "fill:none;stroke:#878787;stroke-width:3.596;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st19 "fill:none;stroke:#E6007E;stroke-width:3.596;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st20 "fill:none;stroke:#878787;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st21 "fill:none;stroke:#B2B2B2;stroke-width:5.0258;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st22 "fill:none;stroke:#9D9D9C;stroke-width:3.5706;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st23 "fill:#FFFFFF;stroke:#878787;stroke-width:5.0901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st24 "fill:none;stroke:#E6007E;stroke-width:4.0727;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st25 "fill:#FFFFFF;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st26 "fill:#FFFFFF;stroke:#B2B2B2;stroke-width:3.2851;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st27 "fill:none;stroke:#878787;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st28 "fill:none;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st29 "fill:none;stroke:#E6007E;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st30 "fill:#FFFFFF;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st31 "display:none;fill:none;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st32 "display:none;">
+	<!ENTITY st33 "fill:none;stroke:#878787;stroke-width:3.0132;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st34 "fill:none;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:9.0425,9.0425;">
+	<!ENTITY st35 "fill:none;stroke:#E6007E;stroke-width:4.5004;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st36 "fill:#FFFFFF;stroke:#E6007E;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+]>
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="240px"
+	 height="240px" viewBox="0 0 240 240" style="enable-background:new 0 0 240 240;" xml:space="preserve">
+<g id="pravítka" style="&st32;">
+</g>
+<g id="zjištění_očekávání">
+</g>
+<g id="prostory">
+</g>
+<g id="příběh">
+</g>
+<g id="program">
+</g>
+<g id="scénář">
+</g>
+<g id="kulturní_program">
+</g>
+<g id="moderace">
+</g>
+<g id="režie">
+</g>
+<g id="produkce">
+</g>
+<g id="technické_zajištění">
+</g>
+<g id="catering">
+</g>
+<g id="hostesky">
+</g>
+<g id="foto">
+</g>
+<g id="video">
+</g>
+<g id="vizáž">
+</g>
+<g id="sportovní_zázemí">
+</g>
+<g id="grafika">
+</g>
+<g id="branding">
+</g>
+<g id="tisk">
+</g>
+<g id="dekorace">
+</g>
+<g id="dárky">
+</g>
+<g id="PR">
+	<g>
+		<path style="&st17;" d="M139.34,135.593c31.517-4.613,53.729-31.148,49.612-59.267c-1.5-10.249-6.295-19.294-13.304-26.428
+			c3.507-7.87,8.507-16.522,15.642-25.021c0,0-15.391,6.201-29.35,14.943c-10.832-5.634-23.922-8.045-37.505-6.057
+			c-31.517,4.613-53.728,31.147-49.612,59.267S107.825,140.205,139.34,135.593z"/>
+		<path style="&st25;" d="M102.429,160.412c0,0,36.119,23.886,72.822-0.583l32.043,10.486c0,0-18.643-16.894-19.809-22.137
+			c0,0,26.799-36.704-9.32-68.745c-17.97-15.94-34.373-13.982-34.373-13.982"/>
+		<path style="&st25;" d="M96.845,52.034c-31.852,0-57.672,23.037-57.672,51.456c0,10.357,3.434,20.001,9.336,28.075
+			c-4.608,7.28-10.811,15.115-19.101,22.491c0,0,16.126-3.908,31.204-10.535c9.902,7.144,22.506,11.426,36.232,11.426
+			c31.854,0,57.674-23.039,57.674-51.457C154.519,75.071,128.698,52.034,96.845,52.034z"/>
+		<path style="&st29;" d="M118.269,101.624c-0.486-5.999-7.969-9.488-13.53-8.272c-5.812,1.27-8.956,6.211-8.651,11.698
+			c0.656,11.866,18.271,21.422,22.031,24.062c3.411-2.459,22.819-11.82,23.145-24.062
+			C141.682,89.145,119.801,91.417,118.269,101.624z"/>
+		<g>
+			<g>
+				<path style="&st8;" d="M89.03,147.596c0,0-0.908-1.349-2.172-3.725"/>
+				<path style="&st34;" d="M83.144,135.633c-3.805-10.133-6.8-25.301,0.643-39.887c9.392-18.408,24.355-24.946,33.799-27.268"/>
+				<path style="&st8;" d="M122.022,67.599c2.668-0.399,4.292-0.399,4.292-0.399"/>
+			</g>
+		</g>
+		<path style="&st9;" d="M106.573,99.295c-4.153,3.981-2.783,9.871,1.529,12.744"/>
+	</g>
+	<g>
+		<g>
+			<path d="M117.709,204.871c0,2.074-0.648,3.661-1.945,4.759c-1.297,1.1-3.14,1.648-5.53,1.648h-1.753v6.855h-4.088v-19.274h6.157
+				c2.338,0,4.115,0.503,5.333,1.51C117.1,201.375,117.709,202.876,117.709,204.871z M108.48,207.93h1.344
+				c1.258,0,2.197-0.248,2.822-0.745c0.623-0.496,0.936-1.219,0.936-2.168c0-0.958-0.262-1.666-0.785-2.123
+				c-0.522-0.457-1.342-0.686-2.458-0.686h-1.858V207.93z"/>
+			<path d="M125.434,210.737v7.396h-4.086v-19.274h5.615c2.619,0,4.558,0.477,5.814,1.431c1.257,0.953,1.885,2.401,1.885,4.344
+				c0,1.134-0.312,2.143-0.936,3.025c-0.624,0.884-1.508,1.576-2.65,2.076c2.9,4.334,4.791,7.133,5.67,8.398h-4.535l-4.602-7.396
+				H125.434z M125.434,207.415h1.318c1.293,0,2.246-0.215,2.861-0.646s0.923-1.107,0.923-2.03c0-0.914-0.314-1.564-0.942-1.951
+				c-0.629-0.387-1.602-0.58-2.92-0.58h-1.24V207.415z"/>
+		</g>
+	</g>
+</g>
+<g id="podpora_komunikace">
+</g>
+<g id="Layer_25">
+</g>
+</svg>

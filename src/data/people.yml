@@ -1,0 +1,45 @@
+- id: team_md
+  portrait: team-dado.jpg
+  name: Milan Dado
+  position: Zakladatel a jednatel společnosti
+  description: Vizionář a obchodník s pevnou vírou, že vše se v dobré obrátí. Největší smysl vidí v PROPOJOVÁNÍ… Businessu, lidí a projektů, které do sebe vzájemně zapadají.
+  email: mdado@alveda.cz
+- id: team_mp
+  portrait: team-milena.jpg
+  name: Mgr. Milena Pikhartová
+  position: Ředitelka<br>Marketing | Komunikace | Produkce
+  description: Komunikace je pro ni alfa a omega spokojeného lidského bytí. Největší radost má z toho, když na akci vše hezky klape. A nejen na akci.<br><br>Šéfredaktorka našeho firemního magazínu ALVEDNÍČEK.
+  email: mpikhartova@alveda.cz
+- id: team_mv
+  portrait: team-misa-2025.jpg
+  name: Mgr. Michaela Vítková
+  position: Kancelář jednatele, produkce
+  description: Stará se o komunikaci s klienty, spravuje smlouvy a objednávky, pamatuje na všechny úkoly. Jejímu bedlivému oku neunikne žádná chybička – v rozpočtech ani v textech. Největší radost má z toho, že může být součástí naší ALVEDA rodiny.
+  email: mvitkova@alveda.cz
+- id: team_aj
+  name: Aleš John
+  position: Partner
+  portrait: team-john.jpg
+  description: Uznávaný jaderník, humorista a vynikající speaker. Náš odborný konzultant s nadhledem a moudrem „starého zbrojnoše“, jak sám s oblibou říkává.
+- id: team_kf
+  name: Mgr. Kateřina Faltinová
+  position: Administrativa, produkce
+  portrait: team-jana.jpg
+  description: Perfektně si poradí jak s potřebnou administrativou, tak s organizací našich akcí. Nejraději má, když má volné pole působnosti a když si s Vámi může hezky popovídat. Ale to, co si u nás cení nejvíc, ostatně stejně jako my všichni, je to, čeho může být součástí.
+  email: jjedinakova@alveda.cz
+- id: team_jj
+  portrait: team-lucie.jpg
+  name: Lucie Loužecká
+  position: Administrativa, asistentka produkce
+  description: Nejmladší posila ALVEDA týmu. Pomáhá s produkcí i s administrativou. Velmi rychle se se vším popasuje s úsměvem a odhodláním. Největší radost má také z toho, že je platnou členkou naší party.
+  email: llouzecka@alveda.cz
+- id: team_zs
+  portrait: team-zuzana.jpg
+  name: MgA. Zuzana Beneš Skopalová
+  position: Grafika, animace
+  description: Veselá a talentovaná grafička a animátorka. Ve vizuálním světě dokáže dát „věcem“ vlídnou a vždy originální tvář. Největší radost má z toho, když se vše podaří na „první dobrou“.
+- id: team_jz
+  portrait: team-jan.jpg
+  name: Jan Lichtenberg
+  position: Video
+  description: Kreativní tvůrce videí a kameraman, jehož čočka má talent zachytit ten správný feeling nejen eventu. Největší radost má z toho, když je práce výzvou a možností se rozvíjet.

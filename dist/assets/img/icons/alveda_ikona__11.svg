@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd" [
+	<!ENTITY st0 "fill:none;stroke:#E6007E;stroke-width:4.9167;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st1 "fill:none;stroke:#B2B2B2;stroke-width:4.5992;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st2 "fill:none;stroke:#E6007E;stroke-width:3.8857;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st3 "display:inline;fill:none;stroke:#878787;stroke-width:3.2851;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st4 "fill:none;stroke:#B2B2B2;stroke-width:3.596;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st5 "fill:none;stroke:#B2B2B2;stroke-width:4.5769;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st6 "fill:none;stroke:#C6C6C6;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st7 "fill:none;stroke:#E6007E;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st8 "fill:none;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;">
+	<!ENTITY st9 "fill:none;stroke:#E6007E;stroke-width:4.5992;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st10 "fill:none;stroke:#878787;stroke-width:5.0901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st11 "fill:#0B727F;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st12 "fill:none;stroke:#B2B2B2;stroke-width:3.5003;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st13 "fill:none;stroke:#B2B2B2;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st14 "fill:none;stroke:#B2B2B2;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st15 "fill:#FFFFFF;stroke:#B2B2B2;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st16 "fill:none;stroke:#B2B2B2;stroke-width:4.3152;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st17 "fill:none;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st18 "fill:none;stroke:#878787;stroke-width:3.596;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st19 "fill:none;stroke:#E6007E;stroke-width:3.596;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st20 "fill:none;stroke:#878787;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st21 "fill:none;stroke:#B2B2B2;stroke-width:5.0258;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st22 "fill:none;stroke:#9D9D9C;stroke-width:3.5706;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st23 "fill:#FFFFFF;stroke:#878787;stroke-width:5.0901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st24 "fill:none;stroke:#E6007E;stroke-width:4.0727;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st25 "fill:#FFFFFF;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st26 "fill:#FFFFFF;stroke:#B2B2B2;stroke-width:3.2851;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st27 "fill:none;stroke:#878787;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st28 "fill:none;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st29 "fill:none;stroke:#E6007E;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st30 "fill:#FFFFFF;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st31 "display:none;fill:none;stroke:#878787;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	<!ENTITY st32 "display:none;">
+	<!ENTITY st33 "fill:none;stroke:#878787;stroke-width:3.0132;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st34 "fill:none;stroke:#B2B2B2;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:9.0425,9.0425;">
+	<!ENTITY st35 "fill:none;stroke:#E6007E;stroke-width:4.5004;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+	
+		<!ENTITY st36 "fill:#FFFFFF;stroke:#E6007E;stroke-width:5.0005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;">
+]>
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="240px"
+	 height="240px" viewBox="0 0 240 240" style="enable-background:new 0 0 240 240;" xml:space="preserve">
+<g id="pravítka" style="&st32;">
+</g>
+<g id="zjištění_očekávání">
+</g>
+<g id="prostory">
+</g>
+<g id="příběh">
+</g>
+<g id="program">
+</g>
+<g id="scénář">
+</g>
+<g id="kulturní_program">
+</g>
+<g id="moderace">
+</g>
+<g id="režie">
+</g>
+<g id="produkce">
+</g>
+<g id="technické_zajištění">
+</g>
+<g id="catering">
+	<g>
+		<path style="&st14;" d="M149.646,87.247c0,9.828,0-7.803,0-7.803s23.107-6.331,16.471-27.679
+			c-6.076-19.544-28.109-12.661-33.115,0.294c0,0,3.983-27.102-24.883-27.089c0,0-29.436-0.013-25.313,26.795
+			c0,0-21.253-24.475-33.597-0.686C36.492,75.589,67.494,80.917,67.494,80.917L67.1,139.494c0,0,22.184,13.27,51.631,9.604"/>
+		<path style="&st14;" d="M61.553,79.347c0,0,10.358,3.301,17.131,1.699"/>
+		<path style="&st14;" d="M67.197,130.803c0,0,17.316,10.017,40.558,9.429"/>
+		<g>
+			<g>
+				<path style="&st27;" d="M119.424,119.565c6.05-4.435,12.053-5.765,19.089-2.926c4.205,1.697,8.514,5.898,16.5,0.14"/>
+				<path style="&st27;" d="M169.016,113.622c4.458-2.043,12.258,0.186,16.345,5.201"/>
+				<path style="&st7;" d="M152.553,156.854v15.313c15.312-0.884,19.435,9.422,19.435,9.422H132.53c0,0-0.122-7.949,13.239-8.888"/>
+				<path style="&st7;" d="M142.542,91.78h38.573c0,0,20.906,64.503-28.563,64.485c-43.16-0.016-30.963-45.706-31.953-45.897"/>
+				<line style="&st28;" x1="152.616" y1="147.433" x2="167.117" y2="98.746"/>
+				<path style="&st28;" d="M170.926,85.1l2.828-10.397c0,0,0.588-1.473,20.316-1.767"/>
+				<circle style="&st28;" cx="123.108" cy="90.015" r="18.845"/>
+				<g style="&st32;">
+					<path style="&st3;" d="M130.303,68.419c0,1.33,0,1.795,0,1.795S130.303,71.06,130.303,68.419c0-2.64,0-4.78,0-4.78
+						S130.303,65.779,130.303,68.419z"/>
+					<path style="&st3;" d="M130.303,88.423c0,2.639,0,4.779,0,4.779S130.303,91.062,130.303,88.423c0-2.641,0-2.263,0-2.263
+						S130.303,85.782,130.303,88.423z"/>
+					<path style="&st3;" d="M120.302,78.421c2.64,0,1.954,0,1.954,0S122.941,78.421,120.302,78.421s-4.78,0-4.78,0
+						S117.662,78.421,120.302,78.421z"/>
+					<path style="&st3;" d="M140.894,78.421c2.64,0,4.78,0,4.78,0S143.533,78.421,140.894,78.421s-2.394,0-2.394,0
+						S138.254,78.421,140.894,78.421z"/>
+					<path style="&st3;" d="M123.059,85.665c1.867-1.867,1.381-1.381,1.381-1.381S124.926,83.798,123.059,85.665
+						c-1.866,1.867-3.379,3.38-3.379,3.38S121.192,87.532,123.059,85.665z"/>
+					<path style="&st3;" d="M137.549,71.177c1.866-1.867,3.379-3.381,3.379-3.381S139.415,69.31,137.549,71.177
+						c-1.6,1.598-1.4,1.4-1.4,1.4S135.949,72.774,137.549,71.177z"/>
+					<path style="&st3;" d="M137.548,85.077c-1.866-1.867-1.866-1.867-1.866-1.867S135.682,83.21,137.548,85.077
+						c1.866,1.866,3.38,3.38,3.38,3.38S139.414,86.943,137.548,85.077z"/>
+					<path style="&st3;" d="M123.058,71.176c-1.865-1.866-3.378-3.38-3.378-3.38S121.192,69.31,123.058,71.176
+						c0.823,0.823,0.433,0.433,0.433,0.433S123.881,71.999,123.058,71.176z"/>
+				</g>
+				<path style="&st7;" d="M165.117,145.96c-2.399,0.486,9.313,1.236,11.35-15.372"/>
+				<line style="&st7;" x1="177.209" y1="123.589" x2="177.209" y2="122.784"/>
+			</g>
+			<g>
+				<line style="&st28;" x1="111.029" y1="90.015" x2="115.85" y2="90.015"/>
+				<line style="&st28;" x1="130.365" y1="90.015" x2="135.186" y2="90.015"/>
+				<line style="&st28;" x1="123.108" y1="102.092" x2="123.108" y2="97.271"/>
+				<line style="&st28;" x1="123.108" y1="82.757" x2="123.108" y2="77.936"/>
+				<line style="&st28;" x1="131.646" y1="98.556" x2="128.143" y2="95.049"/>
+				<line style="&st28;" x1="117.734" y1="84.643" x2="114.566" y2="81.475"/>
+				<line style="&st28;" x1="131.646" y1="81.475" x2="128.149" y2="84.973"/>
+				<line style="&st28;" x1="118.072" y1="95.049" x2="114.566" y2="98.556"/>
+			</g>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path d="M72.56,201.555c-1.538,0-2.729,0.578-3.573,1.734c-0.844,1.155-1.266,2.766-1.266,4.831c0,4.298,1.613,6.446,4.838,6.446
+				c1.354,0,2.993-0.338,4.917-1.015v3.428c-1.582,0.659-3.349,0.989-5.3,0.989c-2.804,0-4.948-0.852-6.434-2.551
+				c-1.485-1.701-2.228-4.143-2.228-7.324c0-2.004,0.365-3.76,1.094-5.268c0.729-1.506,1.777-2.662,3.145-3.467
+				c1.366-0.805,2.968-1.206,4.805-1.206c1.872,0,3.753,0.452,5.643,1.358l-1.318,3.322c-0.721-0.344-1.446-0.643-2.175-0.896
+				C73.979,201.682,73.263,201.555,72.56,201.555z"/>
+			<path d="M90.622,217.705l-0.778-2.004h-0.105c-0.677,0.852-1.374,1.443-2.089,1.773c-0.717,0.328-1.65,0.494-2.802,0.494
+				c-1.415,0-2.529-0.404-3.342-1.213c-0.813-0.809-1.22-1.961-1.22-3.455c0-1.564,0.547-2.717,1.642-3.461
+				c1.094-0.742,2.744-1.152,4.95-1.232l2.558-0.078v-0.646c0-1.494-0.765-2.241-2.294-2.241c-1.178,0-2.562,0.356-4.153,1.067
+				l-1.332-2.715c1.696-0.889,3.577-1.332,5.643-1.332c1.978,0,3.494,0.431,4.548,1.292s1.582,2.171,1.582,3.929v9.822H90.622z
+				 M89.435,210.875l-1.556,0.053c-1.169,0.035-2.039,0.246-2.61,0.633s-0.857,0.977-0.857,1.768c0,1.133,0.65,1.7,1.951,1.7
+				c0.932,0,1.676-0.269,2.235-0.804c0.558-0.537,0.837-1.248,0.837-2.137V210.875z"/>
+			<path d="M103.779,214.765c0.703,0,1.547-0.153,2.531-0.462v2.993c-1.002,0.448-2.232,0.673-3.691,0.673
+				c-1.608,0-2.78-0.406-3.513-1.221c-0.734-0.813-1.101-2.031-1.101-3.658v-7.105H96.08v-1.701l2.215-1.344l1.16-3.111h2.571v3.137
+				h4.126v3.02h-4.126v7.105c0,0.572,0.16,0.994,0.481,1.266C102.827,214.629,103.251,214.765,103.779,214.765z"/>
+			<path d="M115.96,217.969c-2.373,0-4.228-0.655-5.563-1.965s-2.004-3.164-2.004-5.563c0-2.47,0.617-4.379,1.853-5.728
+				c1.234-1.35,2.942-2.024,5.122-2.024c2.083,0,3.705,0.593,4.865,1.78c1.16,1.186,1.74,2.825,1.74,4.917v1.951h-9.505
+				c0.044,1.143,0.382,2.034,1.015,2.677c0.633,0.641,1.521,0.962,2.663,0.962c0.888,0,1.727-0.093,2.518-0.276
+				c0.791-0.186,1.617-0.479,2.479-0.884v3.111c-0.703,0.352-1.455,0.612-2.254,0.784S117.112,217.969,115.96,217.969z
+				 M115.394,205.549c-0.853,0-1.521,0.271-2.004,0.811c-0.483,0.541-0.76,1.309-0.831,2.301h5.643
+				c-0.018-0.992-0.277-1.76-0.778-2.301C116.923,205.82,116.246,205.549,115.394,205.549z"/>
+			<path d="M133.468,202.688c0.545,0,0.998,0.04,1.358,0.118l-0.303,3.771c-0.325-0.088-0.721-0.133-1.187-0.133
+				c-1.283,0-2.283,0.33-2.999,0.989c-0.717,0.659-1.075,1.582-1.075,2.769v7.502h-4.021v-14.74h3.045l0.593,2.479h0.198
+				c0.457-0.826,1.075-1.491,1.852-1.996C131.708,202.941,132.554,202.688,133.468,202.688z"/>
+			<path d="M137.331,199.155c0-1.31,0.729-1.964,2.188-1.964s2.188,0.654,2.188,1.964c0,0.624-0.183,1.11-0.547,1.456
+				c-0.365,0.348-0.912,0.521-1.641,0.521C138.061,201.133,137.331,200.474,137.331,199.155z M141.523,217.705h-4.021v-14.74h4.021
+				V217.705z"/>
+			<path d="M159.348,217.705h-4.021v-8.609c0-1.063-0.189-1.861-0.567-2.393s-0.98-0.798-1.806-0.798
+				c-1.125,0-1.938,0.376-2.439,1.128c-0.501,0.75-0.751,1.996-0.751,3.736v6.936h-4.021v-14.74h3.072l0.541,1.886h0.224
+				c0.448-0.712,1.065-1.25,1.852-1.614c0.787-0.365,1.681-0.548,2.683-0.548c1.714,0,3.015,0.464,3.902,1.392
+				c0.888,0.927,1.332,2.265,1.332,4.014V217.705z"/>
+			<path d="M176.315,202.965v2.044l-2.307,0.593c0.422,0.66,0.633,1.398,0.633,2.215c0,1.582-0.552,2.814-1.654,3.699
+				c-1.104,0.883-2.635,1.324-4.595,1.324l-0.725-0.039l-0.593-0.066c-0.413,0.316-0.62,0.668-0.62,1.055
+				c0,0.58,0.738,0.87,2.215,0.87h2.505c1.617,0,2.85,0.347,3.698,1.042c0.848,0.693,1.272,1.713,1.272,3.059
+				c0,1.723-0.719,3.059-2.155,4.008c-1.438,0.949-3.5,1.424-6.19,1.424c-2.057,0-3.628-0.359-4.713-1.074
+				c-1.085-0.717-1.628-1.721-1.628-3.014c0-0.887,0.277-1.63,0.831-2.228s1.367-1.024,2.439-1.278
+				c-0.413-0.176-0.773-0.464-1.081-0.863c-0.308-0.4-0.461-0.824-0.461-1.273c0-0.563,0.163-1.029,0.488-1.404
+				c0.325-0.373,0.795-0.74,1.411-1.1c-0.773-0.334-1.387-0.871-1.839-1.609s-0.679-1.607-0.679-2.609
+				c0-1.609,0.523-2.853,1.569-3.731s2.54-1.318,4.482-1.318c0.413,0,0.903,0.038,1.47,0.112c0.566,0.074,0.929,0.129,1.087,0.164
+				H176.315z M164.938,219.787c0,0.555,0.266,0.989,0.798,1.306c0.531,0.316,1.276,0.475,2.234,0.475
+				c1.441,0,2.571-0.198,3.388-0.593c0.817-0.396,1.226-0.937,1.226-1.622c0-0.554-0.242-0.937-0.725-1.147s-1.23-0.316-2.241-0.316
+				h-2.083c-0.738,0-1.356,0.174-1.852,0.521C165.186,218.757,164.938,219.217,164.938,219.787z M166.401,207.791
+				c0,0.799,0.182,1.432,0.547,1.898c0.364,0.465,0.92,0.698,1.667,0.698c0.756,0,1.31-0.233,1.661-0.698
+				c0.352-0.467,0.527-1.1,0.527-1.898c0-1.775-0.729-2.664-2.188-2.664C167.139,205.127,166.401,206.016,166.401,207.791z"/>
+		</g>
+	</g>
+</g>
+<g id="hostesky">
+</g>
+<g id="foto">
+</g>
+<g id="video">
+</g>
+<g id="vizáž">
+</g>
+<g id="sportovní_zázemí">
+</g>
+<g id="grafika">
+</g>
+<g id="branding">
+</g>
+<g id="tisk">
+</g>
+<g id="dekorace">
+</g>
+<g id="dárky">
+</g>
+<g id="PR">
+</g>
+<g id="podpora_komunikace">
+</g>
+<g id="Layer_25">
+</g>
+</svg>

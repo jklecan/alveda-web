@@ -1,0 +1,11 @@
+- img: alveda_intro_5_setkani-doprava.jpg
+  class: bgpos-hall 
+  # class: eben bgpos-top-center
+- img: alveda_intro_2_golf.jpg
+  class: default
+- img: alveda_intro_6_begt-vecirek.jpg
+  class: default
+- img: alveda_intro_7_koncert-pro-svobodu.jpg
+  class: default
+- img: alveda_intro_8_nuclear-encounter.jpg
+  class: default

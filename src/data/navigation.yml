@@ -1,0 +1,7 @@
+- { name: "O nás", url: presentation }
+- { name: "Akce na klíč", url: akce-na-klic }
+- { name: "Naše projekty", url: nase-projekty }
+- { name: "Hodnoty", url: magazin }
+- { name: "Galerie", url: galerie }
+- { name: "Reference", url: klienti }
+- { name: "Kontakt", url: contact }
