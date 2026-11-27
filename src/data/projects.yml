@@ -1,80 +1,134 @@
+# Vlastní projekty (sekce "Naše projekty")
+# Podoba podle podkladů ___podklady/11-2026
+#   logo / logo-w        - logo v detailu a jeho šířka v jednotkách návrhu (detail = 960 jednotek)
+#   html-cover           - dvoubarevný nadpis detailu (a titulek accordionu na mobilu)
+#   subtitle-color       - barva podtitulu, text-color - barva odstavců
+#   border / button-color - barva rámečku a textu tlačítka WEB
+#   barvy = klíče z $custom-palette (src/assets/scss/global/_scaffold.scss)
 - id: smr
   index: 1
   name: "MALÉ A MODULÁRNÍ REAKTORY | SMR"
-  logo: smr.svg
-  html-cover: <div class="text-center"><div class="color-darkest-gray project-header-standard">MALÉ A MODULÁRNÍ</div><div class="color-white project-header-standard">REAKTORY</div></div>
+  logo: smr-2026.svg
+  logo-w: 270
+  html-cover: <div class="color-dark project-header-standard">MALÉ A MODULÁRNÍ<br>REAKTORY</div>
   bg: smr
-  color: black
+  color: dark
+  text-color: dark
   image-inactive: alveda_PRmarketing.jpg
   li:
     - Mezinárodní konference, která přináší informace z reálných projektů výstavby jaderných reaktorů menšího výkonu a jak se z nich můžeme poučit při rozvíjení jaderných technologií.
     - Je určena odborníkům, technické veřejnosti, studentům, municipalitám a zájemcům o jadernou energetiku.
-  border: light-gray
+  border: white
+  button-color: dark
   url: https://www.konferencesmr.cz/
 - id: mec
   index: 2
   name: "MEMBRANE Energy Cup"
-  logo: mec.svg
-  html-cover: <div class="text-center"><div class="color-dark-gray project-header-standard">MEMBRANE</div><div class="color-white project-header-standard">ENERGY CUP</div></div>
+  logo: mec-2026.svg
+  logo-w: 229
+  html-cover: <div class="color-dark project-header-standard">MEMBRANE</div><div class="color-white project-header-standard">ENERGY CUP</div>
   bg: mec
   color: white
   image-inactive: alveda_membrane.jpg
   subtitle: "Sportovně-společenské tenisové setkání"
+  subtitle-color: white
+  text-color: dark
   li:
-    - zaměřeno na společnosti působící v oblasti energetiky, plynárenství, chemického průmyslu, investorů a municipalit z jednotlivých regionů.
+    - zaměřené na společnosti působící v oblasti energetiky, plynárenství, chemického průmyslu, investorů a municipalit z jednotlivých regionů.
     - Jeho posláním je jako u mnoha dalších projektů PROPOJOVAT.
-  border: light-gray
+  border: white
 - id: ne
   index: 3
   name: "NUCLEAR ENCOUNTER"
-  logo: ne.svg
-  html-cover: <div class="project-header-smaller font-weight-bold color-darkest-gray">JADERNÉ SETKÁNÍ&nbsp;/<br>JADROVÉ STRETNUTIE&nbsp;/</div><div class="project-header-standard">NUCLEAR<br>ENCOUNTER</div>
+  logo: ne-2026.svg
+  logo-w: 258
+  html-cover: <div class="project-header-smaller"><span class="color-ne-light">JADERNÉ SETKÁNÍ&nbsp;/</span><br><span class="color-ne-mid">JADROVÉ STRETNUTIE&nbsp;/</span></div><div class="color-dark project-header-standard">NUCLEAR<br>ENCOUNTER</div>
   bg: ne
-  color: black
+  color: dark
+  text-color: darkest-gray
   image-inactive: alveda_nuclear.jpg
   li:
     - Setkání jaderníků, které si klade za cíl obnovit tradici pravidelných setkávání odborníků z českých a slovenských jaderných elektráren.
     - Odborná konference určená pro top management jaderných provozů a jejich servisních a dodavatelských organizací.
   url: https://www.alvedanuclear.cz/
-  border: dark-gray
+  border: ne-light
+  button-color: dark
 - id: mak
   index: 4
   name: Marketing a komunikace
-  logo: mak.svg
-  html-cover: <div class="text-center"><div class="color-darkest-gray project-header-standard">MARKETING</div><div class="color-white project-header-standard">a&nbsp;KOMUNIKACE</div></div>
+  logo: mak-2026.svg
+  logo-w: 263
+  html-cover: <div class="color-dark project-header-standard">MARKETING</div><div class="color-white project-header-standard">a&nbsp;KOMUNIKACE</div>
   bg: mak
-  color: black
+  color: dark
   image-inactive: alveda_PRmarketing.jpg
-  subtitle: "Podpora v oblasti PR, interní i externí firemní komunikace"
+  subtitle: "Podpora v oblasti PR, interní i externí komunikace"
+  subtitle-color: dark
+  text-color: dark
   li:
     - Zrealizujeme vstupní průzkum zadaného tématu, zpracujeme a zanalyzujeme data a společně navrhneme účinné nástroje a postupy.
     - Podporu poskytneme v dlouhodobém rozvoji, nápomocni budeme v zajištění potřebných komunikačních platforem – strategicky i prakticky.
-  border: light-gray
+  border: white
 - id: begt
   index: 5
   name: "Business Energy Golf Tour"
-  logo: begt-01.svg
-  html-cover: <div class="project-header-standard">BUSINESS ENERGY</div><div class="color-white project-header-standard">GOLF TOUR</div>
+  logo: begt-2026.svg
+  logo-w: 188
+  html-cover: <div class="color-dark project-header-standard">BUSINESS ENERGY</div><div class="color-white project-header-standard">GOLF TOUR</div>
   bg: begt
-  color: black
+  color: dark
   image-inactive: alveda_golf.jpg
   subtitle: Nadnárodní golfová túra s více než dvacetiletou tradicí
+  subtitle-color: dark
+  text-color: dark
   li:
     - Je zaměřena na top management a majitele společností působících v energetice, teplárenství, strojírenství, stavebnictví a dopravě.
     - Její přidaná hodnota spočívá především v propojování a ve vytváření rodinné atmosféry.
     - Ve spolupráci s Nadačním fondem Mathilda podporuje nevidomé.
-
-  border: light-gray
+  border: white
 - id: infra
   index: 6
   name: "INFRASTRUKTURA MĚST A OBCÍ"
-  logo: infra.svg
-  html-cover: <div class="text-center"><div class="color-dark-gray project-header-standard">INFRASTRUKTURA</div><div class="color-white project-header-standard"> MĚST A OBCÍ</div></div>
+  logo: infra-2026.svg
+  logo-w: 325
+  html-cover: <div class="color-white project-header-standard">INFRASTRUKTURA</div><div class="color-infra-mid project-header-standard">MĚST A OBCÍ</div>
   bg: infra
   color: white
+  text-color: infra-text
   image-inactive: alveda_doprava_new.jpg
-  subtitle: Konference s cílem představit koncepční přístup pro vytváření svazků
   li:
-    - Propojit slovenská a česká města a obce s odborníky z oblasti tepláren, spaloven, svozových společností, materiálového využití, dodavateli paliv, technologií, akademické sféry a státních institucí.
-  border: light-gray
+    - Konference s cílem představit koncepční přístup pro vytváření svazků. Propojit slovenská a česká města a obce s odborníky z oblasti tepláren, spaloven, svozových společností, materiálového využití, dodavateli paliv, technologií, akademické sféry a státních institucí.
+  border: infra-mid
+  button-color: white
   url: http://www.konferenceinfrastruktura.cz/
+- id: njz
+  index: 7
+  name: "NOVÉ JADERNÉ ZDROJE"
+  html-cover: <div class="color-dark project-header-standard">Konference</div><div class="color-white project-header-standard">NOVÉ JADERNÉ<br>ZDROJE V&nbsp;REGIONU</div>
+  bg: njz
+  color: white
+  image-inactive: projekty-hover_7.jpg
+  subtitle: Konference, která informuje o&nbsp;nových jaderných zdrojích v&nbsp;centrální Evropě,
+  subtitle-color: dark
+  text-color: white
+  li:
+    - podporuje setkání investorů s dodavatelským řetězcem, přináší aktuální informace z konkrétních projektů a přispívá k navazování smysluplných obchodních vazeb.
+  border: white
+  button-color: white
+  url: https://www.newenergysourcesconference.cz/
+- id: ppc
+  index: 8
+  name: "PAROPLYNOVÉ CYKLY"
+  logo: ppc.svg
+  logo-w: 396
+  html-cover: <div class="color-white project-header-standard">Konference<br>Paroplynové cykly</div>
+  bg: ppc
+  color: white
+  text-color: white
+  image-inactive: projekty-hover_8.jpg
+  li:
+    - Téma paroplynových cyklů dostává v současné době nový impulz v souvislosti s dekarbonizací a přechodem teplárenství i energetiky na ekologičtější způsob provozu. Paroplynové elektrárny se postupně stávají klíčovým zdrojem stability jako budoucí náhrada uhelné energetiky a zdrojem flexibility v rámci doplnění energetického mixu včetně zálohy za OZE.
+    - Konference Paroplynové cykly by ráda vytvořila prostor pro sdílení a informační propojování v rámci České a Slovenské republiky.
+  border: ppc-accent
+  button-color: white
+  url: https://www.konferenceppc.cz/

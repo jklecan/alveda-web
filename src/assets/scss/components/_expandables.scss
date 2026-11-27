@@ -372,3 +372,90 @@ $ei-heights: (
         @include expand-list($s);
     }
 }
+
+// ---------------------------------------------------------------------------
+// Detail projektu podle podkladů 11-2026
+// Návrh detailu má šířku 960 jednotek = polovina okna (50vw),
+// 1 jednotka návrhu = 50vw / 960 = 0.0521vw
+// ---------------------------------------------------------------------------
+$pd-unit: 0.0521vw;
+
+.project-detail {
+
+    .project-detail-logo {
+        margin-bottom: clamp(20px, 55 * $pd-unit, 55px);
+        img {
+            display: block;
+            width: calc(var(--logo-w, 260) * #{$pd-unit});
+            min-width: calc(var(--logo-w, 260) * 0.5px);
+            max-width: 100%;
+            height: auto;
+        }
+    }
+
+    .project-detail-heading {
+        margin-bottom: clamp(16px, 40 * $pd-unit, 40px);
+
+        .project-header-standard {
+            font-weight: 800;
+            font-size: clamp(24px, 50 * $pd-unit, 50px);
+            line-height: 1.1;
+            text-align: left;
+        }
+        .project-header-smaller {
+            font-weight: 800;
+            font-size: clamp(15px, 30 * $pd-unit, 30px);
+            line-height: 1.2;
+            margin-bottom: 0.25em;
+        }
+    }
+
+    .project-detail-subtitle {
+        font-weight: 800;
+        font-size: clamp(16px, 30 * $pd-unit, 30px);
+        line-height: 1.25;
+        margin-bottom: clamp(10px, 20 * $pd-unit, 20px);
+    }
+
+    .project-detail-text {
+        font-weight: 600;
+        font-size: clamp(14px, 23 * $pd-unit, 23px);
+        line-height: 1.38;
+        & + .project-detail-text {
+            margin-top: clamp(10px, 24 * $pd-unit, 24px);
+        }
+    }
+
+    .project-detail-button-holder {
+        margin-top: clamp(24px, 85 * $pd-unit, 85px);
+    }
+
+    .close-button {
+        font-size: clamp(40px, 80 * $pd-unit, 80px);
+        font-weight: 700;
+    }
+}
+
+// Tlačítko WEB se šipkou
+.project-web-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    font-weight: 800;
+    font-size: clamp(16px, 29.45 * $pd-unit, 29px);
+    line-height: 1;
+    padding: 0.38em 1.05em;
+    border-style: solid;
+    border-width: clamp(2px, 3.42 * $pd-unit, 3px);
+    background: transparent;
+    transition: background-color 0.2s ease-in-out;
+    &:hover,
+    &:focus {
+        background-color: rgba(255, 255, 255, 0.15);
+    }
+    .project-web-button-arrow {
+        width: 0.42em;
+        height: 0.78em;
+        flex: none;
+    }
+}

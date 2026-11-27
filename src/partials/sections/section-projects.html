@@ -11,7 +11,7 @@
                     <h2 class="font-style-heading-section padding-half-bottom">NAŠE projekty</h2>
                     <blockquote class="font-style-subheading">Organizujeme také vlastní projekty,</blockquote>
                     <p class="margin-quarter-bottom">
-                        které mají za cíl vytvářet příjemné prostředí pro navázání a rozvinutí obchodních i osobních vazeb.
+                        které mají za cíl vytvářet příjemné prostředí pro navázání a rozvinutí smysluplných obchodních i osobních vazeb.
                         Vše s přidanou hodnotou znalosti trhu a schopností propojovat. I vy můžete být součástí.
                     </p>
                             
@@ -74,31 +74,31 @@
                 <article id="project-detail-{{this.id}}" class="project-detail active-content moveable vertical-wrapper padding-base-vertical padding-expandator-horizontal background-{{this.bg}} color-{{this.color}} center-content-vertically-using-flex" data-index="{{this.index}}">
                     <div class="vertical-centrator">
                             <h3 class="display-none">{{this.name}}</h3>
-                            <button class="close-button deactivator color-{{this.color}}" aria-label="Close menu" type="button" >
+                            <button class="close-button deactivator color-white" aria-label="Zavřít" type="button" >
                                 <span aria-hidden="true">&times;</span>
                             </button>
                             <!-- Logo projektu -->
                             {{#if this.logo }}
-                            <div class="project-logo padding-two-paragraphs-bottom margin-zero">
-                                <img class="lazy" style="max-width:65%;" data-src="{{root}}/assets/img/logos/projects/{{this.logo}}">
+                            <div class="project-logo project-detail-logo margin-zero">
+                                <img class="lazy" style="--logo-w: {{this.logo-w}};" alt="{{this.name}}" data-src="{{root}}/assets/img/logos/projects/{{this.logo}}">
                             </div>
                             {{/if}}
                             <!-- Grafický text -->
-                            <div class="padding-two-paragraphs-bottom padding-paragraph-top margin-zero">{{{ this.html-cover }}}</div>
+                            <div class="project-detail-heading margin-zero">{{{ this.html-cover }}}</div>
                             <!-- Podtitul -->
                             {{#if this.subtitle }}
-                            <div class="padding-paragraph-bottom margin-zero font-style-quote">{{{ this.subtitle }}}</div>
+                            <div class="project-detail-subtitle margin-zero color-{{this.subtitle-color}}">{{{ this.subtitle }}}</div>
                             {{/if }}
                             <!-- Odstavce -->
                             {{#if this.li }}
                             {{#each this.li }}
-                            <p class="project-paragraph padding-paragraph-bottom margin-zero">{{this}}</p>
+                            <p class="project-detail-text margin-zero color-{{../text-color}}">{{this}}</p>
                             {{/each }}
                             {{/if }}
                             <!-- Tlačítko -->
                             {{#if this.url }}
-                            <div class="display-block padding-paragraph-top">
-                                <a type="button" class="project-more-button border-color-{{this.border}} margin-quarter-top display-inline-block margin-zero" target="_blank" href="{{this.url}}">WEB</a>
+                            <div class="project-detail-button-holder">
+                                <a class="project-web-button border-color-{{this.border}} color-{{this.button-color}}" target="_blank" rel="noopener" href="{{this.url}}">WEB<svg class="project-web-button-arrow" viewBox="0 0 10 18" aria-hidden="true"><path d="M1 1l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
                             </div>
                             {{/if}}
                     </div>

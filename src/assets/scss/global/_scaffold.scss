@@ -19,8 +19,17 @@ $custom-palette: (
     mak: #e5007e,
     begt: #aec90b,
     sod: #3c3c3b,
-    smr:#fbb220,
-    infra: #898989,
+    smr: #ffab03,
+    infra: #3c3c3b,
+    njz: #30cde1,
+    ppc: #223e91,
+    // Barvy detailů projektů (podklady 11-2026)
+    dark: #1d1d1b,
+    ne-light: #b9b9b9,
+    ne-mid: #838587,
+    infra-mid: #878787,
+    infra-text: #b2b2b2,
+    ppc-accent: #f8af3c,
 );
 
 @each $scope,$color in $custom-palette {
@@ -46,6 +55,20 @@ $custom-palette: (
     }
     .border-color-#{$scope} {
         border-color: $color !important;
+    }
+}
+
+// Přechodová pozadí projektů (podklady 11-2026)
+$gradient-backgrounds: (
+    njz: linear-gradient(30deg, #12294f 0%, #30cde1 60%, #ffd09c 93%),
+    ppc: linear-gradient(330deg, #f8af3c 0%, #223e91 32%, #061c54 68%),
+);
+@each $scope,$gradient in $gradient-backgrounds {
+    .background-#{$scope} {
+        background: $gradient;
+    }
+    .background-#{$scope}-accordion {
+        background: $gradient !important;
     }
 }
 
