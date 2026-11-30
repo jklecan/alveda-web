@@ -6,3 +6,5 @@ bower_components
 .cache
 .idea
 etc/
+# Podklady od grafika (velke soubory, mimo git)
+___podklady/
