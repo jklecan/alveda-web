@@ -193,7 +193,9 @@ window.onload = function() {
 /**
  * Sosnout videa z kanálu
  */
-const apik = "AIzaSyD2x70-rjvNL0RuEePC6YHU_dp2YFsCk00"; 
+// API klíč odstraněn (byl veřejně v repu, viz GitHub secret scanning alert #1).
+// Při obnovení tohoto kódu použít nový klíč omezený na HTTP referrer webu + YouTube Data API.
+const apik = "";
 const channelId = "UCVbd5PwCxJ46Eohjne8ci6A"; 
 const skipVideo = "5TUoeAmi624";
 let channelVideos = [];
