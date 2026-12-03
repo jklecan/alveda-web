@@ -21,18 +21,12 @@
   position: Partner
   portrait: team-john.jpg
   description: Uznávaný jaderník, humorista a vynikající speaker. Náš odborný konzultant s nadhledem a moudrem „starého zbrojnoše“, jak sám s oblibou říkává.
-- id: team_kf
-  name: Mgr. Kateřina Faltinová
+- id: team_jj
+  name: Jana Jedináková
   position: Administrativa, produkce
   portrait: team-jana.jpg
   description: Perfektně si poradí jak s potřebnou administrativou, tak s organizací našich akcí. Nejraději má, když má volné pole působnosti a když si s Vámi může hezky popovídat. Ale to, co si u nás cení nejvíc, ostatně stejně jako my všichni, je to, čeho může být součástí.
   email: jjedinakova@alveda.cz
-- id: team_jj
-  portrait: team-lucie.jpg
-  name: Lucie Loužecká
-  position: Administrativa, asistentka produkce
-  description: Nejmladší posila ALVEDA týmu. Pomáhá s produkcí i s administrativou. Velmi rychle se se vším popasuje s úsměvem a odhodláním. Největší radost má také z toho, že je platnou členkou naší party.
-  email: llouzecka@alveda.cz
 - id: team_zs
   portrait: team-zuzana.jpg
   name: MgA. Zuzana Beneš Skopalová
