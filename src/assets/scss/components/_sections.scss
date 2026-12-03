@@ -370,26 +370,30 @@ footer#footer {
         align-content: center;
         align-items: center;
         justify-content: center;
+        height: 95px;
 
 
+        // pocet log v radku podle sirky displeje; na velkych obrazovkach 9 jako v podkladu (PDF 12-2026)
         $widths:(
             small: 2,
-            mobile: 3,
+            submedium: 3,
             medium: 4,
             taxi: 5,
-            large: 7,
-            alarge: 8,
-            //xlarge: 8,
-            ylarge: 8,
-            xxxlarge: 10
+            large: 6,
+            ylarge: 9
         );
         @each $bp,$val in $widths {
             @media ( min-width: map.get($breakpoints,$bp) ) {
-                width: math.percentage(math.div(1, $val));
+                // odecist mezery (gap 10px), aby se do radku vesel presne $val log
+                width: calc((100% - #{($val - 1) * 10px}) / #{$val});
             }
         }
         img{
-            max-width: 70%; max-height: 80%;
+            // vyska kazdeho loga je v data/logos.yml (vyrovnana plocha); sirka dopocitana z pomeru stran
+            display: block;
+            width: auto;
+            max-width: 85%;
+            object-fit: contain;
 
         }
     }

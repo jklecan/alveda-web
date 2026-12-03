@@ -1,77 +1,77 @@
-- logo_partner_01.png
-- logo_partner_02.png
-- logo_partner_03.png
-- logo_partner_04.png
-- logo_partner_05.png
-- logo_partner_06.png
-- logo_partner_07.png
-- logo_partner_08.png
-- logo_partner_09.png
-- logo_partner_10.png
-- logo_partner_11.png
-- logo_partner_12.png
-- logo_partner_13.png
-- logo_partner_14.png
-- logo_partner_15.png
-- logo_partner_16.png
-- logo_partner_17.png
-- logo_partner_18.png
-- logo_partner_19.png
-- logo_partner_20.png
-- logo_partner_21.png
-- logo_partner_22.png
-- logo_partner_23.png
-- logo_partner_24.png
-- logo_partner_25.png
-- logo_partner_26.png
-- logo_partner_27.png
-- logo_partner_28.png
-- logo_partner_29.png
-- logo_partner_30.png
-- logo_partner_31.png
-- logo_partner_32.png
-- logo_partner_33.png
-- logo_partner_34.png
-- logo_partner_35.png
-- logo_partner_36.png
-- logo_partner_37.png
-- logo_partner_38.png
-- logo_partner_39.png
-- logo_partner_40.png
-- logo_partner_41.png
-- logo_partner_42.png
-- logo_partner_43.png
-- logo_partner_44.png
-- logo_partner_45.png
-- logo_partner_46.png
-- logo_partner_47.png
-- logo_partner_48.png
-- logo_partner_49.png
-- logo_partner_50.png
-- logo_partner_51.png
-- logo_partner_52.png
-- logo_partner_53.png
-- logo_partner_54.png
-- logo_partner_55.png
-- logo_partner_56.png
-- logo_partner_57.png
-- logo_partner_58.png
-- logo_partner_59.png
-- logo_partner_60.png
-- logo_partner_61.png
-- logo_partner_62.png
-- logo_partner_63.png
-- logo_partner_64.png
-- logo_partner_65.png
-- logo_partner_66.png
-- logo_partner_67.png
-- logo_partner_68.png
-- logo_partner_69.png
-- logo_partner_70.png
-- logo_partner_71.png
-- logo_partner_72.png
-- logo_partner_73.png
-- logo_partner_74.png
-- logo_partner_75.png
-- logo_partner_76.png
-- logo_partner_77.png
+# Loga partneru. height = vyska v px, spocitana tak, aby loga zabirala zhruba stejnou plochu (~3600 px2).
+# Novy partner: SVG oriznute na obsah do assets/img/logos/partners/, height = round(sqrt(3600 / (sirka/vyska))).
+# Poradi podle podkladu ___podklady/12-2026/Web_ALVEDA_Reference_loga_partneru.pdf (zleva doprava, po radcich).
+- file: esco.svg
+  height: 38
+- file: cez.svg
+  height: 46
+- file: cvut.svg
+  height: 43
+- file: dosan.svg
+  height: 37
+- file: edf.svg
+  height: 40
+- file: mathilda.svg
+  height: 60
+- file: energoprojekt-praha.svg
+  height: 33
+- file: enseco.svg
+  height: 28
+- file: fakulta-fjfi.svg
+  height: 38
+- file: prazska-plynarenska.svg
+  height: 33
+- file: ic-energo.svg
+  height: 67
+- file: reaktortest.svg
+  height: 24
+- file: mifre.svg
+  height: 34
+- file: min-prumyslu.svg
+  height: 39
+- file: net4gas.svg
+  height: 63
+- file: el-chvalenice.svg
+  height: 29
+- file: nuvia.svg
+  height: 32
+- file: plz-kraj.svg
+  height: 34
+- file: ppa-controll.svg
+  height: 22
+- file: javys.svg
+  height: 75
+- file: metrostav.svg
+  height: 32
+- file: profi-steel.svg
+  height: 36
+- file: renault.svg
+  height: 56
+- file: skoda-js.svg
+  height: 31
+- file: rolls-royce.svg
+  height: 47
+- file: seven-global.svg
+  height: 27
+- file: sigma.svg
+  height: 66
+- file: slovenske-el.svg
+  height: 32
+- file: ujv.svg
+  height: 65
+- file: se-cz.svg
+  height: 28
+- file: roez.svg
+  height: 34
+- file: vuje.svg
+  height: 43
+- file: vu-zvaracsky.svg
+  height: 32
+- file: sdruzeni-mest-sk.svg
+  height: 60
+- file: westinghouse.svg
+  height: 31
+- file: zat.svg
+  height: 43
+- file: witkowitz.svg
+  height: 38
